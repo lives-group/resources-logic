@@ -29,12 +29,12 @@ library
       Syntax.Syntax
     , Lexer.Lexer
     , Parser.Parser
-    -- , Semantics.State
+    , Semantics.State
     , Semantics.CostModel
-    -- , Semantics.Interpreter
-    -- , PBT.Generator
-    -- , PBT.Shrinker
-    -- , PBT.Adversarial
+    , Semantics.Interpreter
+    , PBT.Generator
+    , PBT.Shrinker
+    , PBT.Adversarial
     -- , Analysis.Schedule
     -- , Analysis.Calibration
     -- , Analysis.Trend
